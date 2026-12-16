@@ -86,4 +86,4 @@ Cloud | Microservices | DevOps | Generative AI | Agile
 * **Architecture:** Software Architecture Patterns, Modular Monoliths, Microservices
 * **Backend:** Spring, REST APIs, Kafka
 * **DevOps & Infrastructure:** Docker, Kubernetes, DevOps, Gradle, Git, GitHub
-* **Cloud & AI:** Cloud Computin
+* **Cloud & AI:** Cloud
