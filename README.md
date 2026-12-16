@@ -81,4 +81,4 @@ Cloud | Microservices | DevOps | Generative AI | Agile
 
 ### Key Knowledge
 
-* **Programming:** Programming
+* **Programming:
