@@ -80,5 +80,3 @@ Cloud | Microservices | DevOps | Generative AI | Agile
 🎓 **MBA in Web Software Development**
 
 ### Key Knowledge
-
-* **Programming:
